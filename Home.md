@@ -47,8 +47,7 @@ The tool is developed using the following technologies:
   `/>`
 
 Make sure 'XX' match the values in your mysql configuraiton. 
-
-5. Start MySQL if not already started
+5. Load the scripts at /igamt/igamt-lite-resource/docs/igl.sql into your mysql db. 
 
 # How to set up the client side (mac os only)
 1. Install nodejs: https://nodejs.org/
