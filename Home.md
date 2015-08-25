@@ -1,5 +1,5 @@
 Welcome to the igamt wiki!
-The wiki provided instructions on how to set up the development environment for the IGAMT tool. The instractions  
+The wiki provided instructions on how to set up the development environment for the IGAMT tool. The instructions have been tested only mac os only.
 # Architecture (in progress)
 The tool is developed using the following technologies:
 ### Server Side
