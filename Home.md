@@ -5,7 +5,7 @@ The tool is developed using the following technologies:
 ### Server Side
 * Spring 4 
 * Hibernate 
-* H2 DB
+* MySQL DB
 * Maven for build and dependency management 
 ### Client Side:
 * Angular JS
