@@ -17,6 +17,9 @@
 
 ### ISSUES
 - html content are not interpreted in generated pdf IG documents
+- Message meta data should contain structID, eventType, messageType as not editable
+- drag and drop not working for messages 
+
 
 
 
