@@ -1,16 +1,19 @@
 ### GOALS
-- TAKE 1.5 PROFILES AND CREATE LOCAL PROFILES TO MEET CONNECTICUT REQUIREMENT
-- GET VENDORS READY FOR HL7 1.5
-- BY MID YEAR BE ABLE TO PUBLISH A GUIDE 
+- Take 1.5 profiles and create local profiles to meet CT requirements 
+- Get vendors ready for HL7 1.5
+- By mid year be able to publish a guide
 
 ### PROFILES TO CREATE
 - Z22
 - Z23
 - Z34
-- Z44 (ONC REQUIRES ALL VENDORS TO SUPPORT)
+- Z44 (ONC does not requires all vendors to support this)
 
 ### REQUIREMENTS
-- INCORPORATE ALL CURRENT IZ PROFILES INTO IGAMT (USER WILL BE NOTIFIED THAT A PROFILE HAVE CHANGED OR THE TOOL WILL UPDATE USER'S PROFILE DYNAMICALLY). CREATE AN IG DOCUMENT THAT HAVE ALL CONFORMANCE PROFILES. 
+- Incorporate all current iz profiles into igamt. two ways to handle updates:
+  - notify all user of changes 
+  - update user profiles after prompting the user of the changes 
+- create a unique ig document containing all iz conformance profiles 
 
 ### ISSUES
 - html content are not interpreted in generated pdf IG documents
