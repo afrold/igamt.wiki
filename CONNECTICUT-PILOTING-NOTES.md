@@ -3,7 +3,7 @@
 - Get vendors ready for HL7 1.5
 - By mid year be able to publish a guide
 
-### PROFILES TO CREATE
+### CT PROFILES
 - Z22
 - Z23
 - Z34
