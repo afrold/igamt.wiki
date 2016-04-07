@@ -1,3 +1,4 @@
+This page describes the Implementation Guide Authoring and Management Tool functionalities
 # Functionalities
 * Browse existing IG
 * Create custom IG from HL7 standard
