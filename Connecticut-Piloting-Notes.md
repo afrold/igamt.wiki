@@ -20,6 +20,10 @@
 - Message meta data should contain structID, eventType, messageType as not editable
 - drag and drop not working for messages 
 
+### Notes (04/26/2016) 
+Add Definition Text for Conformance Profiles
+
+
 
 
 
