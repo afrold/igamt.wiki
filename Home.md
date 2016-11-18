@@ -87,4 +87,14 @@ line 116 ~ 121: make them commented
 grunt serve
 http://localhost:9000/#/home
 
+6. Add external dependencies
+
+* vocabServiceClient
+
+    Location: igamt-lite-service/lib/vocabServiceClient-1.0.jar
+
+    Install Script:
+    `mvn install:install-file -Dfile=<Local Path to vocabServiceClient-1.0.jar> -DgroupId=gov.cdc.phinvads \`
+    `-DartifactId=<vocabServiceClient -Dversion=1.0 -Dpackaging=jar`
+
 
