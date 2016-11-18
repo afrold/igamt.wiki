@@ -95,6 +95,6 @@ http://localhost:9000/#/home
 
     Install Script:
     `mvn install:install-file -Dfile=<Local Path to vocabServiceClient-1.0.jar> -DgroupId=gov.cdc.phinvads \`
-    `-DartifactId=<vocabServiceClient -Dversion=1.0 -Dpackaging=jar`
+    `-DartifactId=vocabServiceClient -Dversion=1.0 -Dpackaging=jar`
 
 
