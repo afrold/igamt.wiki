@@ -2,8 +2,8 @@
 
 ## Demonstrate the following features for feedbacks
 1. Message(Global) level conformance statements (Rob Snelick)
-2. The initial Profile components (Harold Affo or Ismail)
-3. User Datatype Library (Harold Affo) 
+2. The initial Profile components (Ismail)
+3. User Datatype Library (Rob Snelick)
 4. Sharing of Datatype between users (Harold Affo)
 
 ## Next Steps for the development 
