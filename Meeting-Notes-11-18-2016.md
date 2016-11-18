@@ -1,8 +1,8 @@
 # Goals of the meeting:
 
-## Demonstrate the following features to get feedback from users
+## Demonstrate the following features for feedbacks
 1. Message(Global) level conformance statements (Rob Snelick)
-2. The initial Profile components and gather feed back from community before proceeding (Harold Affo or Ismail)
+2. The initial Profile components (Harold Affo or Ismail)
 3. User Datatype Library (Harold Affo) 
 4. Sharing of Datatype between users (Harold Affo)
 
