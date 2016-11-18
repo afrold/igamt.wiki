@@ -7,7 +7,13 @@
 4. Initial Sharing of Datatype between users (Abdel)
 
 ## Next Steps for the development 
-1. Integrate New Export Layout Style
-2. Apply Profile Components to a Base Profile to create Composite Profiles
-3. Sharing of Value Sets, Datatypes, Segments 
-4. Editing shared Ig Document by participants ?   
+
+
+### Action items
+* When users select a context, we need to provide explanation to the user, below the panel. Craig will send a use case to support the global conformance statements
+* Integrate New Export Layout Style
+* Apply Profile Components to a Base Profile to create Composite Profiles
+* Sharing of Value Sets, Datatypes, Segments 
+* Editing shared Ig Document by participants ?   
+
+
