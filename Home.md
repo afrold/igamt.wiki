@@ -56,38 +56,11 @@ Make sure 'XX' match the values in your mysql configuraiton.
 4. Run `npm install`
 5. Run `bower install`
 6. Run `grunt build`. This will build the client and export to igamt/igamt-lite-controller/webapps/
-
-
-### Steps to code client side
-
-1. igmat-lite-client/app/lib/profileBackEndStub.js
-release all of commented codes
-2. igmat-lite-client/app/index.html
-line 132: release comments : 
-<script src="lib/angular-mocks/angular-mocks.js"></script>
-line 143: release comments: 
-<script src="lib/profileBackEndStub.js"></script>
- 
-3. igmat-lite-client/app/scripts/app.js
-line 26-27:  release comments     
-`,`
-`‘ngMockE2E'`
-4. igmat-lite-client/app/scripts/services/userInfoService.js
-line 116 ~ 121: make them commented
-`var isAuthenticated = function() {`
-`//            if ( angular.isObject(currentUser) && currentUser.authenticated === true) {`
-`//                return true;`
-`//            }`
-`//            else {`
-`//                return false;`
-`//            }`
-                                    `return true;`
-                        `};`
-5. Start grunt and test
+7. Start grunt and test
 grunt serve
 http://localhost:9000/#/home
 
-6. Add external dependencies
+###  Add external dependencies
 
 * vocabServiceClient
 
