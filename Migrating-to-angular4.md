@@ -1,4 +1,5 @@
 Official upgrade documentation site: https://angular.io/guide/upgrade
+Target project structure:https://github.com/angular/quickstart 
 
 Others documentations: 
 * Hybrid approach: https://hackernoon.com/angular-v4-hybrid-upgrade-application-73d5afba1e01
