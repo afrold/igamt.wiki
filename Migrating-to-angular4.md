@@ -19,17 +19,16 @@
 ## Home Page 
 
 ## IG Document Page 
-List IG Documents by Scope 
+### List IG Documents by Scope 
 * Create 
 * Edit 
 * Clone
 * Delete 
 * Read
 * Pagination 
-* Sort 
 * DnD 
 * Search by title 
-Menu bar 
+### Menu bar 
 * Edit Current 
 * Connect to GVT 
 * Export 
@@ -39,7 +38,7 @@ Menu bar
 * Close 
 * Filter ToC 
 
-Table of Contents
+### Table of Contents
 Text Sections
 * *DnD across sections
 * * Add New
@@ -48,7 +47,7 @@ Text Sections
 * * Delete 
 * * Copy
 
-Message Infrastructure
+### Message Infrastructure
 * Conformance Profiles 
 * * Add New
 * * Export 
@@ -228,6 +227,33 @@ Edit Area
 
 
 ## Data type Library Page 
+### Data type Library List 
+* Create 
+* Edit 
+* Clone
+* Delete 
+* Read
+* Pagination 
+* Search by title 
+
+### Edit Current Data type
+Menu bar 
+* Edit Current 
+* Connect to GVT 
+* Export 
+* Usage Filter 
+* Share 
+* Verify 
+* Close 
+* Filter ToC 
+
+Table of Content 
+* Meta data 
+* Data types 
+* Derived Data types 
+
+### Data type Evolution
+
 
 
 
