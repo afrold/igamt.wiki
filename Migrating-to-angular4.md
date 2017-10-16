@@ -8,6 +8,7 @@
 * Delta Page 
 * Documentation Page 
 * Configuration Page 
+
 * Search Page
 * About 
 * Login Page 
@@ -18,7 +19,7 @@
 
 ## Home Page 
 
-## IG Document Page 
+## IG Document Page (Epic)
 ### List IG Documents
 * Create 
 * Edit 
@@ -254,6 +255,91 @@ Table of Content
 * Derived Data types 
 
 ### Data type Evolution
+* View Delta between two incompatible version 
+* Filter Data type
+
+
+## Shared Elements Page 
+* Table of contents
+* * Accepted Data types 
+* * * Select/Open
+* * * Delete
+* * Pending Data types 
+* * * Accept 
+* * * Reject 
+* * * Select/Open Data type 
+
+* Edit Area 
+* * Meta data 
+* * Definition
+* * * Pre-Text 
+* * * Post-Text 
+* * * Structure
+* * * * Display Column
+* * * Conformance Statements
+* * * Predicates
+* * * Cross-references
+* * * Save
+* * * Reset
+
+## Delta Page 
+* Conformance Profile 
+* Segment 
+* Data type
+* Value Set 
+
+## Documentation Page 
+Table of Content
+* User Guide
+* * Create New 
+* * Select/Open 
+
+* FAQs
+* * Create New 
+* * Select/Open 
+
+* IG Decision
+* * Create New 
+* * Select/Open 
+
+* Release Notes
+* * Create New 
+* * Select/Open 
+ 
+* My notes 
+* * Create New 
+* * Select/Open 
+
+Edit Area 
+* Edit 
+* Delete 
+* Save 
+* Reset 
+
+## Configuration Page 
+* Message Options
+* Value Set Options
+* Data type Options
+* Segment Options
+* Profile Component Options 
+* Conformance Profile Options
+* Composite Profile Options
+
+## Search 
+Menu bar 
+* Search by Type, Name and Hl7 Version combined 
+
+Result 
+* HTML View 
+* JSON View 
+* Link Tab
+* * HTML Link 
+* * JSON Link 
+ 
+## About Page 
+Nothing for the moment 
+
+
 
 
 
