@@ -19,7 +19,7 @@
 ## Home Page 
 
 ## IG Document Page 
-### List IG Documents by Scope 
+### List IG Documents
 * Create 
 * Edit 
 * Clone
@@ -28,7 +28,8 @@
 * Pagination 
 * DnD 
 * Search by title 
-### Menu bar 
+### Current IG Document
+#### Menu bar 
 * Edit Current 
 * Connect to GVT 
 * Export 
@@ -38,7 +39,7 @@
 * Close 
 * Filter ToC 
 
-### Table of Contents
+#### Table of Contents
 Text Sections
 * *DnD across sections
 * * Add New
@@ -47,7 +48,7 @@ Text Sections
 * * Delete 
 * * Copy
 
-### Message Infrastructure
+#### Message Infrastructure
 * Conformance Profiles 
 * * Add New
 * * Export 
