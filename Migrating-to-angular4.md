@@ -1,6 +1,201 @@
-* Official upgrade documentation site: https://angular.io/guide/upgrade
-* Target project structure:https://github.com/angular/quickstart 
+# Pages to upgrade 
+* Header Page
+* Footer Page
+* Home page 
+* IG Document Page 
+* Data type Library Page 
+* Shared Elements Page 
+* Delta Page 
+* Documentation Page 
+* Configuration Page 
+* Search Page
+* About 
+* Login Page 
+* Accounts Page
+* Exit Confirmation Dialog 
 
-* Others documentations: 
-** Hybrid approach: https://hackernoon.com/angular-v4-hybrid-upgrade-application-73d5afba1e01
-** All at once approach: https://vsavkin.com/migrating-angular-1-applications-to-angular-2-in-5-simple-steps-40621800a25b 
+## Header Page 
+
+## Home Page 
+
+## IG Document Page 
+List IG Documents by Scope 
+* Create 
+* Edit 
+* Clone
+* Delete 
+* Read
+* Pagination 
+* Sort 
+* DnD 
+* Search by title 
+Menu bar 
+* Edit Current 
+* Connect to GVT 
+* Export 
+* Usage Filter 
+* Share 
+* Verify 
+* Close 
+* Filter ToC 
+
+Table of Contents
+Text Sections
+* *DnD across sections
+* * Add New
+* * Select/Open 
+* * Dnd
+* * Delete 
+* * Copy
+
+Message Infrastructure
+* Conformance Profiles 
+* * Add New
+* * Export 
+* * Select/Open 
+* * Dnd
+* * Delete 
+* * Copy 
+* * Edit Root Section 
+
+* Profile Components
+* * Add New
+* * Select/Open 
+* * Delete 
+
+* Composite Profiles 
+* * Create New
+* * Select/Open/Build
+* * Delete
+* * Add Profile Components
+
+* Segment and Fields 
+* * Add HL7 Segments
+* * Create Flavor 
+* * Delete Segment 
+* * Select/Open 
+* * Edit Root Section 
+
+
+* Data types 
+* * Add HL7 Data type 
+* * Add User Data type 
+* * Add Master Data type 
+* * Add Shared Data type 
+* * Create Data type Flavor
+* * Delete Data type 
+* * Select/Open 
+* * Edit Root Section 
+
+
+* Value Sets 
+* * Add New Value Set 
+* * Add HL7 Value Set 
+* * Add PHINVADS Value Set 
+* * Create Value Set Flavor
+* * Import Value Set
+* * Delete Value Set 
+* * Export Value Set 
+* * Select/Open  
+* * Edit Root Section 
+
+
+Filter Toc 
+* * Filter by Conformance Profile
+* * Clear Filter by Conformance Profile 
+* * Filter by Segment 
+* * Clear Filter by Segment 
+
+Edit Area
+
+* IG Doc Metadata
+* * Change Cover Picture  
+* * remove Cover Picture
+* * Save 
+* * reset 
+
+* Text Section 
+* * Save
+* * Reset 
+
+* Profile Components  
+* * Meta data 
+* * Definition
+* * * Pre-Text 
+* * * Post-Text 
+* * * Structure
+* * * * Delete Profile Component Items 
+* * * * Add Profile Component Items 
+* * * * DnD Profile Component Items 
+* * Cross-references 
+* * Save
+
+* Conformance Profiles
+* *  Save 
+* *  Reset
+* * Conformance Profile
+* * * Meta data 
+* * * Definition
+* * * * Pre-Text 
+* * * * Post-Text 
+* * * * Structure
+* * * * * Verify
+* * * * * Display Column
+* * * * * Add SegmentRef/Group
+* * * * Conformance Statements
+* * * * Predicates
+* * * Delta
+* * * Save
+* * * Reset
+
+* Composite Profile
+* * Composition
+* * * Remove Profile Component 
+* * * DnD Profile Component 
+* * Metadata 
+* * Definition
+
+* Segment and Fields 
+* *  Save 
+* *  Reset
+* * Segment
+* * * Meta data 
+* * * Definition
+* * * * Pre-Text 
+* * * * Post-Text 
+* * * * Structure
+* * * * * Verify
+* * * * * Display Column
+* * * * * Add Field
+* * * * Conformance Statements
+* * * * Predicates
+* * * * Co-constraints
+* * * Delta
+* * * Save
+* * * Reset
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
