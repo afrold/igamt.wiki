@@ -170,11 +170,64 @@ Edit Area
 * * * * Conformance Statements
 * * * * Predicates
 * * * * Co-constraints
+* * * * Dynamic Mapping for OBX Segment
 * * * Delta
+* * * Cross-references
 * * * Save
 * * * Reset
 
 
+* Data types
+* *  Save 
+* *  Reset
+* * Data type
+* * * Meta data 
+* * * Definition
+* * * * Pre-Text 
+* * * * Post-Text 
+* * * * Structure
+* * * * * Verify
+* * * * * Display Column
+* * * * Conformance Statements
+* * * * Predicates
+* * * Delta
+* * * Cross-references
+* * * Save
+* * * Reset
+
+* Value  Sets
+* * Root Section 
+* * Summary Page 
+* * * Select Value Sets to Export 
+* * * Summary Table  
+* *  Save 
+* *  Reset
+* * Value Set 
+* * * Meta data 
+* * * Definition
+* * * * Pre-Text 
+* * * * Post-Text 
+* * * * Structure
+* * * * * Verify
+* * * * * Display Column
+* * * * * Add Codes 
+* * * * * Delete Codes 
+* * * * * Add Code System
+* * * * * Delete Code System
+* * * * * Filter 
+* * * * * * by Value  
+* * * * * * by Code System  
+* * * * * * by Usage   
+* * * * * * by Description  
+* * * * * Select Usage 
+* * * * * Change Attributes 
+* * * Delta
+* * * Cross-references
+* * * Save
+* * * Reset
+
+
+## Data type Library Page 
 
 
 
