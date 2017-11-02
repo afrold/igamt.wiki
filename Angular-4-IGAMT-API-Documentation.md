@@ -13,7 +13,7 @@ To ensure that the data is loaded before the component is initialized we use **G
 
 The Guard's main role is to check the consistency of the ID passed and getting the data referenced by the latter : 
 
-- Preconditions : 
+Preconditions : 
 * The ID must exist
 * The ID must be coherent with the rest of the route's loaded data (e.g does the loaded segment belong the the IG loaded from the route
 
@@ -25,7 +25,7 @@ The workspace service's role is to store the application's state, the only state
 
 The application's state is nothing more than the selected Entity elements (IG, Segment, Datatype ...)
 
-The Workspace Service is a singleton loaded by the AppModule's provider and should not be provided in a submodule.
+**IMPORTANT :** The Workspace Service is a singleton loaded by the AppModule's provider and should not be provided in a submodule.
 
 ### Usage
 
@@ -68,7 +68,7 @@ For each selected entity a header is displayed in the right panel to display the
 
 **NOTE** : This component is not complete further headers should be defined here
 
-## Guide for creating general components and using them modules
+## Guide for creating general components and using them in modules
 
 The general components are designed to be used in any part of the tool that requires then and are building blocks for the view. (e.g DisplayBadge, EntityHeader)
 
