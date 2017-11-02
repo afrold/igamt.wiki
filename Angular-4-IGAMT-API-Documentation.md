@@ -31,7 +31,9 @@ The Workspace Service is a singleton loaded by the AppModule's provider and shou
 
 * You can persist an Entity by using the method : 
 
-`setCurrent(entity : Entity, object : any)`
+```ts
+     setCurrent(entity : Entity, object : any)
+```
 
 "**entity**" is an enum that identifies the entities that can be persisted, you can add new keys to the Entity enum if you need to store an entity other than the defined ones. This should be avoided in the case of transient data that serve the purpose of executing a task. Only the entities that are needed to define the application's state at a given route should be persisted by the service.
 
@@ -39,7 +41,9 @@ The Workspace Service is a singleton loaded by the AppModule's provider and shou
 
 * You can get a persisted entity by using the method : 
 
-`getCurrent(entity : Entity)`
+```ts
+     getCurrent(entity : Entity)
+```
 
 Note that an entity will be available to the component linked to it's route and any component down in the hierarchy. There is no guaranty that the data will be available to parent components and it serves no practical purpose.
 
@@ -72,5 +76,107 @@ The general components are designed to be used in any part of the tool that requ
 
 The UtilsModule is the one that declares the view bits that can be reused, these components can be created under the `/common` directory and added to the `/utils/utils.module.ts` file.
 You can import this module in any module that uses these components.
+
+# Modal Dialog Prime NG
+
+In order to create a dialog using Prime NG, make your dialog component extend PrimeDialogAdapter in order to handle the dialog is an async fashion.
+
+## Usage 
+
+### Life Cycle Hook : 
+```ts
+    abstract onDialogOpen() 
+```
+This function gets executed when a dialog is opened. your dialog component needs to implements this 
+
+### API
+```ts
+    hook(parent : any)
+```
+```ts
+    // In dialog component ngOnInit or Constructor
+    super.hook(this)
+```
+Used in dialog component to hook the adapter.
+
+```ts
+    open(data : any)
+```
+Opens the dialog and initializes it's attributes with the data provided e.g : 
+
+```ts
+    dismissWithNoData()
+```
+Close the dialog
+
+```ts
+    dismissWithData(data : any);
+```
+Close this dialog and return data
+
+#### Example
+
+```ts 
+@Component({
+   selector : 'my-dialog'
+   template : `<p-dialog [(visible)]="_visible" ...>
+                  {{myAttribute}}
+                  <button (click)="close()"></button>
+                  <button (click)="closeWithData({ x : 'a' })"></button>
+               </p-dialog>`
+}
+class MyDialog extends PrimeDialogAdapter {
+    //Needs to give default value in order to be able to init data with open function
+    myAttribute : string = ""
+    
+    constructor(){}
+    ngOnInit(){
+        // Mandatory
+        super.hook(this);
+    }
+
+    onDialogOpen(){
+        // Init code
+    }
+
+    close(){
+        this.dismissWithNoData();
+    }
+
+    closeWithData(data : any){
+        this.dismissWithData(data);
+    }
+}
+
+@Component({
+   selector : 'my-component'
+   template : `<button (click)="openDialog()"></button>
+               <my-dialog></my-dialog>`
+}
+class MyComponent {
+    //Get Reference to my dialog component
+    @ViewChild(MyDialog) dialogCtrl: MyDialog;
+    
+    constructor(){}
+    ngOnInit(){
+    }
+
+    openDialog(){
+        this.dialogCtrl.open({
+            myAttribute : "value"
+        })
+        .subscribe(
+            result => {
+             console.log(result);
+            }
+        );
+    }
+}
+
+
+```
+
+
+
 
 
