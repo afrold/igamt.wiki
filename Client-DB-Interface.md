@@ -173,7 +173,7 @@
 
 `
 
-# Profile File Component
 # Section
 # TOC Tree
+# Profile Components
 # Composite Profiles
